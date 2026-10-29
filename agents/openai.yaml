@@ -1,7 +1,0 @@
-interface:
-  display_name: "Русский UX‑редактор"
-  short_description: "Пишет и редактирует тексты интерфейсов на русском"
-  default_prompt: "Проверь и отредактируй UX‑текст на русском языке. Сохрани продуктовый смысл, учти компонент и русский синтаксис."
-
-policy:
-  allow_implicit_invocation: true

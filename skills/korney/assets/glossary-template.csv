@@ -1,0 +1,10 @@
+ru_term,en_term,component_or_context,do_not_translate,forbidden_variants,notes
+заказ,order,везде,no,"purchase; shipment",Одно каноническое имя сущности
+счёт,account,банковский продукт,no,"bill; check",В контексте оплаты услуги — bill
+заявка,application,кредит / карта,no,"claim; bid",Для поддержки — request
+личный кабинет,account,навигация,no,"personal cabinet; personal area",
+войти,sign in,кнопка и ссылка,no,log in,Выбрать одно и держать во всём продукте
+пополнить,add money,кнопка (en-US),no,replenish,Для en-GB — top up
+тариф,plan,подписка,no,tariff,
+СБП,SBP (Faster Payments System),способ оплаты,no,,Пояснение в скобках только при первом упоминании
+Example,Example,название продукта,yes,,Не переводить и не склонять

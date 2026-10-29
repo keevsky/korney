@@ -1,0 +1,9 @@
+{
+  "name": "korney",
+  "version": "2.0.0",
+  "description": "Russian UX editor for interface copy with an English UI translation mode: buttons, errors, forms, notifications, screen reviews, and string files.",
+  "author": {
+    "name": "Kirill"
+  },
+  "skills": "./skills/"
+}
